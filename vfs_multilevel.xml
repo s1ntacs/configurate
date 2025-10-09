@@ -1,0 +1,15 @@
+<VFS name="MultiLevelVFS">
+    <folder name="level1">
+        <folder name="level2">
+            <folder name="level3">
+                <file name="deep_file.txt">Файл на 3 уровне</file>
+                <file name="binary.dat" encoding="base64">SGVsbG8gVkZTIEJpbmFyeSE=</file>
+            </folder>
+            <file name="file2.txt">Файл на 2 уровне</file>
+        </folder>
+    </folder>
+    <folder name="docs">
+        <file name="manual.txt">Документация</file>
+    </folder>
+    <file name="root_file.txt">Файл в корне</file>
+</VFS>

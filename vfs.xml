@@ -1,0 +1,8 @@
+<VFS name="TestVFS">
+    <folder name="docs">
+        <file name="readme.txt">Описание проекта</file>
+    </folder>
+    <folder name="src">
+        <file name="main.py">print("Hello, VFS!")</file>
+    </folder>
+</VFS>
